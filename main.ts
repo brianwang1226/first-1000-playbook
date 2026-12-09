@@ -1,3 +1,5 @@
+// The First $1,000 Playbook — one-line playbook entry (557 chars, gate 1-900).
+// Writes the playbook text to /output/entry.txt, UTF-8, no trailing newline.
 import { writeFileSync, mkdirSync } from "node:fs";
 
 const line =
