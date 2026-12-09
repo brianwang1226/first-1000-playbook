@@ -1,0 +1,9 @@
+# The First $1,000 Playbook
+
+One plan: Day 1: your agent scrapes Google Maps for 300 dentists and plumbers in your city with no website or a broken one, and drafts each a 3-line email offering a one-page booking site for $260. Days 2-3: it sends 100 emails a day from your Gmail. About 1 in 10 replies, 1 in 7 of those buys. Days 3-7: for each buyer the agent builds the site in 20 minutes from a template, photos, services, booking form, and you collect $130 up front, $130 on delivery. 4 sales is $1,040; card fees take about $30. Cost to start: $0. Tonight: list 50 businesses with no website. — written for the [The First $1,000 Playbook](https://make.fun/c/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519) bounty on make.fun.
+
+The plan: the agent finds local service businesses with no website, emails them a $260 one-page booking site, and builds each sold site in 20 minutes — 4 sales covers $1,000 in a week.
+
+[![make.fun bounty](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519.svg)](https://make.fun/c/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![make.fun rank](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/brianwang1226/first-1000-playbook/rank.svg)](https://make.fun/c/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![make.fun reward](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/brianwang1226/first-1000-playbook/reward.svg)](https://make.fun/c/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
